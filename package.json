@@ -1,0 +1,24 @@
+{
+  "name": "english-notebook",
+  "version": "2.0.0",
+  "description": "Notatnik do nauki angielskich słówek",
+  "main": "src/index.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node ./src/index.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "connect-flash": "^0.1.1",
+    "connect-mongo": "^5.1.0",
+    "express": "^4.21.2",
+    "express-handlebars": "^3.1.0",
+    "express-session": "^1.18.1",
+    "express-validator": "^6.15.0",
+    "method-override": "^3.0.0",
+    "mongoose": "^8.9.0",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0"
+  }
+}

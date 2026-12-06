@@ -1,0 +1,24 @@
+@import 'variables';
+@import 'mixins';
+@import 'reset';
+@import 'styleBtn';
+@import 'navigation';
+@import 'home';
+@import 'footer';
+@import 'signin';
+@import 'signup';
+@import 'notes';
+@import 'newNote';
+@import 'newRule';
+@import 'allRules';
+@import 'quiz';
+@import 'message';
+@import 'instruction';
+@import 'exercises';
+
+body {
+  font-family: $main-font;
+  background-color: $primary-bgc;
+}
+
+// font-family: 'Montserrat', sans-serif;

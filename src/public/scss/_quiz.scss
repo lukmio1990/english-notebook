@@ -1,0 +1,90 @@
+.quiz {
+  width: 300px;
+  min-height: 400px;
+  border: 1px solid $primary-bgc;
+  border-radius: 20px;
+  padding: 15px;
+  background-color: rgba(21, 32, 43, 0.7);
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    display: grid;
+    grid-template-rows: 100px 50px 50px 100px 50px 50px;
+  }
+
+  &__word {
+    @include flex-center;
+    color: $primary-color;
+  }
+
+  &__input {
+    font-size: 18px;
+    padding: 5px 15px;
+    outline: none;
+    background-color: black;
+    border: none;
+    border: 1px solid black;
+    border-radius: 50px;
+    width: 100%;
+    color: $primary-color;
+    transition: border 0.3s;
+    &:focus {
+      border: 1px solid $green-color;
+    }
+  }
+
+  &__solution {
+    @include flex-center;
+    font-size: 22px;
+    position: relative;
+    &--span {
+      color: $primary-color;
+      padding-right: 10px;
+    }
+  }
+
+  &__translate {
+    @include flex-center;
+    color: $primary-color;
+    opacity: 0;
+  }
+
+  &__check,
+  &__next {
+    @include flex-center;
+    font-size: 18px;
+    padding: 10px 7px;
+    margin-top: 3px;
+  }
+
+  &__correct,
+  &__uncorrect {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 40px;
+    opacity: 0;
+  }
+  &__correct {
+    color: $green-color;
+  }
+
+  &__uncorrect {
+    color: $red-color;
+  }
+}
+
+@keyframes solution {
+  0% {
+    opacity: 0;
+    display: none;
+  }
+  10% {
+    display: block;
+  }
+  100% {
+    opacity: 1;
+  }
+}

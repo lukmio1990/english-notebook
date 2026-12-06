@@ -1,0 +1,71 @@
+<div class="notes-wrap">
+  <h1 class="notes-wrap__title"> Fiszki </h1>
+  {{#if notes}}
+
+  <div class="notes-quiz__btn"><a class="notes-quiz__link" href="/quiz">Quiz</a></div>
+
+  <div class="notes-exercise__btn"><a class="notes-quiz__link" href="/exercises">Ćwiczenia</a></div>
+
+  <div class="search">
+    <input type="text" name="search_-word" id="" class="search__input" placeholder="Szukaj..." spellcheck="false">
+    <div class="search__icon"><i class="fas fa-search"></i></div>
+  </div>
+  <div class="counter"></div>
+
+  <div class="notes">
+    {{#each notes}}
+
+    <div class="note">
+
+      <h3 class="note__word">{{word}}</h3>
+      <p class="note__translate">{{translate}}</p>
+
+      <div class="note__options">
+
+        <div class="options__btn">
+          <a class="note__btn-edit" href="/notes/edit/{{_id}}"><i class="fas fa-edit"></i></a>
+
+          <form action="/notes/delete/{{_id}}?_method=DELETE" method="POST">
+            <input type="hidden" name="_method" value="DELETE">
+            <button class="note__btn-delete" type="submit"><i class="fas fa-trash-alt"></i> </button>
+          </form>
+        </div>
+
+        <div class="rating">
+          <i class="fas fa-thumbs-down rating__icon"></i>
+          {{!-- <i class="rating__icon"></i> --}}
+          <p class="rating__content">{{rating correct uncorrect}}</p> <span>%</span>
+
+        </div>
+        <button class="note__cog"><i class="fas fa-cog"></i></button>
+
+
+      </div>
+      <div class="note__statistics ">
+        <p class="note__totalAnswers">
+          <span><i class=" note__total fas fa-globe"></i></span>
+          {{total correct uncorrect}}
+        </p>
+        <p class="note__correctAnswers">
+          <span><i class=" note__correct fas fa-check-circle"></i></span>
+          {{correct}}
+        </p>
+        <p class="note__incorrectAnswers">
+          <span><i class=" note__uncorrect fas fa-times-circle"></i></span>
+          {{uncorrect}}
+        </p>
+      </div>
+    </div>
+
+    {{/each}}
+    {{else}}
+
+    <div class="notes-empty">
+      <h3 class="notes-empty__title">Nie masz żadnych słówek</h3>
+      <a class="notes-empty__link" href="/notes/add">Dodaj pierwsze słówko lub zdanie</a>
+
+    </div>
+
+    {{/if}}
+  </div>
+</div>

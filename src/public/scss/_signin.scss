@@ -1,0 +1,78 @@
+.signin {
+  display: flex;
+  flex-direction: column;
+  background-color: $primary-bgc;
+  padding: 35px 50px;
+  box-shadow: 0px 0px 21px 0px $primary-bgc;
+  margin: 35px 0;
+  @media (max-width: 410px) {
+    & {
+      padding: 15px 18px;
+    }
+  }
+
+  @media (max-width: 400px) {
+    & {
+      width: 97vw;
+    }
+  }
+
+  &__title {
+    text-align: center;
+    color: $primary-color;
+    border-bottom: 1px solid white;
+    padding-bottom: 5px;
+  }
+
+  &__logo {
+    padding: 0;
+    justify-content: center;
+    margin: 20px 0 10px 0;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  & input {
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid $secondary-bgc;
+    font-size: 20px;
+    color: $primary-color;
+    padding: 10px;
+    margin-top: 20px;
+    font-family: $main-font;
+    font-weight: bold;
+    transition: border-bottom 0.3s;
+
+    &:focus {
+      outline: none;
+      border: none;
+      border-bottom: 1px solid $green-color;
+    }
+  }
+
+  &__error {
+    color: red;
+    padding: 2px;
+  }
+
+  &__submit {
+    background-color: transparent;
+    padding: 12px 10px;
+    font-size: 22px;
+    margin-top: 20px;
+  }
+
+  &__paragraph {
+    margin-top: 5px;
+    color: $primary-color;
+  }
+
+  &__link {
+    margin-top: 5px;
+    color: $secondary-bgc;
+  }
+}
